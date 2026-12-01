@@ -21,7 +21,6 @@ public class FindPosition {
 		}
 		System.out.println("Arrays after sorting : ");
 		System.out.println(Arrays.toString(arr));
-		scanner.close();
 		for(int i = 0; i<arr.length; i++) {
 			if(k-1 == i) {
 				System.out.println("The " +k + "'rd highest element is " + arr[i]);
