@@ -4,7 +4,8 @@ import java.util.Scanner;
 
 public class CustomizedException {
 
-	public static void main(String[] args) throws InvalidPatientIdException, InvalidReasonException, InvalidAmountException {
+	public static void main(String[] args) throws InvalidPatientIdException, InvalidReasonException,
+									InvalidAmountException {
 		Scanner scanner = new Scanner(System.in);
 		System.out.println("Enter the name of the patient :");
 		String name = scanner.next();
