@@ -26,6 +26,7 @@ public class Task1112 {
 				System.out.print(i + " ");
 			}
 		}
+		System.out.println("Array List : ");
 	}
 }
 
