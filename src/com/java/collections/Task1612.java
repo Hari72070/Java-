@@ -11,9 +11,16 @@ public class Task1612 {
 		List<Integer> list1 = new ArrayList<>();
 
 		while (num > 0) {
-			int temp = num % 10;
-			list1.add(temp);
+			int digit = num % 10;
+			list1.add(digit);
 			num = num / 10;
+		}
+		int i=0; 
+		int j = list1.size()-1;
+		while(i<j) {
+			int temp = list1.get(i);
+			list1.set(i, list1.get(j));
+			list1.set(j, temp);
 		}
 	}
 
