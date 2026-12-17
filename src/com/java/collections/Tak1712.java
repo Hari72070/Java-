@@ -7,11 +7,14 @@ public class Tak1712 {
 
 	public static void main(String[] args) {
 		Scanner scanner = new Scanner(System.in);
+
 		System.out.println("Enter the String : ");
 		String str = scanner.next();
 		Stack<Character> s = new Stack<>();
+
 		for (int i = 0; i < str.length(); i++) {
 			char ch = str.charAt(i);
+
 			if (ch == '(' || ch == '{' || ch == '[') {
 				s.push(ch);
 			} else if (ch == ')' || ch == '}' || ch == ']') {
@@ -29,27 +32,7 @@ public class Tak1712 {
 		}
 
 		System.out.println(s.isEmpty());
-
+		Object[] obj = { 10, 20, new Object[] { 10, 20, 30 }, new Object[] { 10, 20, 30 } };
+		System.out.println(obj[2].getClass());
 	}
 }
-
-//
-//Write a Java program to check if a given string of brackets (), {}, [] is valid using a Stack.
-//Push opening brackets into the stack and pop when a matching closing bracket is found.
-//If stack is empty at the end, print true, otherwise print false.
-//                char top = stack.pop();
-//
-//                if ((ch == ')' && top != '(') ||
-//                    (ch == '}' && top != '{') ||
-//                    (ch == ']' && top != '[')) {
-//
-//                    System.out.println(false);
-//                    return;
-//                }
-//            }
-//        }
-//
-//        // Check remaining opening brackets
-//        System.out.println(stack.isEmpty());
-//    }
-//}
