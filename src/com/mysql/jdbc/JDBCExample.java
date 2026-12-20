@@ -7,6 +7,7 @@ import java.sql.Statement;
 public class JDBCExample {
 
 	public static void main(String[] args) {
+		System.out.println("Steps for cinncetiong jdbc to database");
 		try {
 			// step 1 :
 			Class.forName("com.mysql.cj.jdbc.Driver");
