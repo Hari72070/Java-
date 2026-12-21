@@ -7,20 +7,20 @@ import java.util.TreeSet;
 public class StackExample {
 
 	public static void main(String[] args) {
-		Stack<String> st = new Stack<>();
-		st.push("Java");
-		st.push("SQL");
-		st.push("HTML");
-		System.out.println(st);
+		Stack<Integer> st = new Stack<>();
+		st.push(10);
+		st.push(20);
+		st.push(30);
+		st.push(40);
+		System.out.println(st.pop());
+		st.push(50);
+		System.out.println(st.peek());
 		st.pop();
+		st.push(60);
+		System.out.println(st.search(20));
 		System.out.println(st);
-		SortedSet<Integer> set = new TreeSet<>();
-		set.add(1);
-		set.add(2);
-		set.add(4);
-		set.add(3);
-		System.out.println(set);
- 	}
+		System.out.println(st.size());
+	}
 
 }
 
