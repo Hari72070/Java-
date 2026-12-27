@@ -9,7 +9,7 @@ class TrafficSignal extends Thread {
             Thread.sleep(5000);
 
             System.out.println("YELLOW");
-            Thread.sleep(2000);
+            Thread.sleep(3000);
 
             System.out.println("GREEN");
             Thread.sleep(5000);
