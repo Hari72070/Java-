@@ -6,7 +6,7 @@ public class CaseStudy {
 		p.displayMessage();
 		p.makePayment();
 		System.out.println("-------------------");
-		
+		System.out.println("________________");
 		p = new CreditCardPayment();
 		p.displayMessage();
 		p.makePayment();
